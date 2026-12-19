@@ -1,3 +1,5 @@
+> **This frontend has moved.** The WebAssembly frontend is now part of [gomeboycolor](https://github.com/djhworld/gomeboycolor/tree/master/frontends/wasm).
+
 gomeboycolor
 ============================
 **This project is a work in progress and is no way near complete!**
